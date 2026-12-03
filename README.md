@@ -1,3 +1,5 @@
+<img src="assets/logo.svg" alt="" width="88" height="88">
+
 # Pickle Cider
 
 **Version 2.0** - Native macOS tools for working with Apple Notes - sync, backup, and automatic version history.
@@ -6,15 +8,15 @@
 
 ## What's Included
 
-### 🫙 Pickle Cider - GUI App
-A beautiful SwiftUI app combining sync and version history.
+### Pickle Cider (GUI app)
+A SwiftUI app that combines sync and version history.
 - Dashboard with stats at a glance
 - Browse all tracked notes
 - Drag & drop import/export
 - Control the Pickle daemon
 - Full Disk Access onboarding
 
-### 🍺 Cider - CLI Sync Tool
+### Cider (command-line sync)
 Bidirectional sync between Apple Notes and markdown files.
 ```bash
 cider pull ~/notes --recursive    # Export notes to markdown
@@ -22,7 +24,7 @@ cider push ~/notes/doc.md         # Upload to Apple Notes
 cider sync ~/notes                # Bidirectional sync
 ```
 
-### 🥒 Pickle - CLI Version History
+### Pickle (command-line version history)
 Automatic version history with background daemon.
 ```bash
 pickle install                    # Install background daemon

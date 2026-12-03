@@ -1,0 +1,11 @@
+remote_theme: arf-io/pages-theme
+plugins:
+  - jekyll-remote-theme
+title: "Pickle Cider"
+description: "Native macOS tools for Apple Notes: two-way sync with files, automatic version history and a SwiftUI app."
+exclude:
+  - "Package.swift"
+  - "Resources"
+  - "Scripts"
+  - "Sources"
+  - "Tests"
